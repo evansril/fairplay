@@ -1,6 +1,7 @@
 ﻿import Link from "next/link";
 import { MessageCircle } from "lucide-react";
 import SocialIcon from "@/components/SocialIcon";
+import Wordmark from "@/components/Wordmark";
 import { nav, services, site, socials } from "@/lib/site";
 
 export default function Footer() {
@@ -10,10 +11,7 @@ export default function Footer() {
         <div className="container">
           <div className="footer-grid">
             <div className="footer-about">
-              <Link className="wordmark wordmark-light" href="/">
-                <span className="wordmark-name">Fair Play</span>
-                <span className="wordmark-sub">Promotions</span>
-              </Link>
+              <Wordmark light />
               <p>{site.mission}</p>
               <ul className="footer-social" aria-label="Fair Play Promotions on social media">
                 {socials.map(({ label, href }) => (

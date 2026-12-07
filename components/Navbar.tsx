@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Mail, Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import SocialIcon from "@/components/SocialIcon";
+import Wordmark from "@/components/Wordmark";
 import { nav, site, socials } from "@/lib/site";
 
 export default function Navbar() {
@@ -40,10 +41,7 @@ export default function Navbar() {
       </div>
 
       <nav className="container main-nav" aria-label="Main">
-        <Link className="wordmark" href="/" aria-label={`${site.name}, home`}>
-          <span className="wordmark-name">Fair Play</span>
-          <span className="wordmark-sub">Promotions</span>
-        </Link>
+        <Wordmark onClick={() => setOpen(false)} />
 
         <button
           className="menu-button"
