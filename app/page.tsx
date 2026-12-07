@@ -5,6 +5,7 @@ import {
   Cake,
   Check,
   Mail,
+  Phone,
   MessageCircle,
   Rocket,
   Trophy,
@@ -15,7 +16,7 @@ import HeroSection from "@/components/HeroSection";
 import Footer from "@/components/Footer";
 
 const images = {
-  hero: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=2000&q=80",
+  hero: "/playfair.png",
   about: "https://images.unsplash.com/photo-1571266028243-d220c9c3b90b?auto=format&fit=crop&w=1200&q=80",
 };
 
@@ -37,7 +38,7 @@ const steps = [
 const promises = ["One team from concept to clean-up", "Entertainment that fits your crowd", "Clear budgets and timelines"];
 
 const WHATSAPP_URL =
-  "https://wa.me/15551234567?text=Hello%20Fair%20Play%20Promotions%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.";
+  "https://wa.me/233597067761?text=Hello%20Fair%20Play%20Promotions%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.";
 
 function SectionHeading({ id, eyebrow, title, intro }: { id: string; eyebrow: string; title: string; intro?: string }) {
   return (
@@ -56,10 +57,10 @@ export default function Home() {
       <main>
         <HeroSection image={images.hero} />
 
-        <section id="our-events" className="section container" aria-labelledby="events-title">
+        <section id="services" className="section container" aria-labelledby="events-title">
           <SectionHeading
             id="events-title"
-            eyebrow="What we organise"
+            eyebrow="Our services"
             title="Events we specialise in"
             intro="Whatever the occasion, we bring the planning, production and entertainment together under one roof."
           />
@@ -111,9 +112,7 @@ export default function Home() {
             <p className="eyebrow">About Fair Play</p>
             <h2 id="about-title">We make every detail feel effortless.</h2>
             <p>
-              Fair Play Promotions brings event planning and entertainment together under one roof. We
-              collaborate closely with you to shape memorable experiences that feel considered from the
-              first idea to the final applause.
+              Fair Play Promotions is an event organizing and sports agency based in ghana. We are aimed at publicly celebrating important days, events, people and achievements to inspire and empower socio-economic development.
             </p>
             <ul className="promise-list">
               {promises.map((item) => (
@@ -133,11 +132,14 @@ export default function Home() {
               <p>Tell us what you&apos;re imagining and we&apos;ll help bring it to life.</p>
             </div>
             <div className="contact-actions">
-              <a className="button button-light" href="mailto:hello@fairplaypromotions.com">
+              <a className="button button-light" href="mailto:fairplaypromotions7@gmail.com">
                 <Mail size={20} aria-hidden="true" /> Email us
               </a>
               <a className="button button-outline-light" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                 <MessageCircle size={20} aria-hidden="true" /> WhatsApp
+              </a>
+              <a className="button button-outline-light" href="tel:+233597067761">
+                <Phone size={20} aria-hidden="true" /> 059 706 7761
               </a>
             </div>
           </div>

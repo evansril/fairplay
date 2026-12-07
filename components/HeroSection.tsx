@@ -17,7 +17,7 @@ export default function HeroSection({ image }: HeroSectionProps) {
       <Image
         className="hero-image"
         src={image}
-        alt="Elegant gala event with decorated tables and stage lighting"
+        alt="Modern event hall with round tables, large projection screens and a wooden ceiling"
         fill
         priority
         sizes="100vw"
@@ -41,8 +41,8 @@ export default function HeroSection({ image }: HeroSectionProps) {
           <a className="button button-primary" href="#contact">
             Plan Your Event <ArrowRight size={20} aria-hidden="true" />
           </a>
-          <a className="button button-ghost" href="#our-events">
-            Explore Our Events
+          <a className="button button-ghost" href="#services">
+            Explore Our Services
           </a>
         </div>
         <ul className="hero-highlights">

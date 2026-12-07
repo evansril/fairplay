@@ -4,7 +4,7 @@ import { CalendarDays, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const links = [
-  { label: "Events", href: "#our-events" },
+  { label: "Services", href: "#services" },
   { label: "How We Work", href: "#process" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
