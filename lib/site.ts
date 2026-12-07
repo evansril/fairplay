@@ -9,9 +9,9 @@ export const site = {
   phoneHref: "tel:+233597067761",
   whatsapp:
     "https://wa.me/233597067761?text=Hello%20Fair%20Play%20Promotions%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.",
-  // TODO: full office address, opening hours and business registration number
-  address: "Ghana",
-  hours: "[Opening hours]",
+  // TODO: street address and business registration number
+  address: "Accra, Ghana",
+  hours: "Monday to Saturday, 8:00 am to 5:00 pm",
   registration: "",
   mission:
     "We exist to publicly celebrate the days, events, people and achievements that matter, and to use those moments to inspire and strengthen social and economic development in Ghana.",
