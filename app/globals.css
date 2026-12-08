@@ -283,6 +283,16 @@ h3 { font-size: 22px; }
 .contact-details a { text-decoration: underline; text-underline-offset: 4px; }
 .contact-details a:hover { color: var(--crimson); }
 
+/* ---------- Long-form text (legal pages) ---------- */
+.prose > * { max-width: 68ch; }
+.prose h2 { margin: 44px 0 12px; font-size: clamp(22px, 2vw, 26px); }
+.prose p, .prose ul { margin-bottom: 14px; }
+.prose ul { padding-left: 22px; list-style: disc; }
+.prose li { margin-bottom: 6px; padding-left: 4px; }
+.prose li::marker { color: var(--crimson); }
+.prose a { color: var(--crimson); text-decoration: underline; text-underline-offset: 4px; }
+.prose-meta { color: var(--stone); font-size: 15px; }
+
 .not-found { min-height: 50vh; }
 .not-found .lede { margin-block: 16px 32px; color: var(--stone); }
 
@@ -308,6 +318,8 @@ h3 { font-size: 22px; }
   border-top: 1px solid rgb(255 255 255 / 0.15);
   font-size: 14px; color: rgb(255 255 255 / 0.55);
 }
+.footer ul.footer-legal { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer-legal a { color: rgb(255 255 255 / 0.75); }
 
 .whatsapp {
   position: fixed; right: 24px; bottom: 24px; z-index: 40;

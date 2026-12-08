@@ -56,6 +56,10 @@ export default function Footer() {
           <div className="footer-bottom">
             <p>© 2026 {site.name}. All rights reserved.</p>
             {site.registration && <p>Registered in Ghana, no. {site.registration}</p>}
+            <ul className="footer-legal">
+              <li><Link href="/privacy">Privacy policy</Link></li>
+              <li><Link href="/terms">Terms of use</Link></li>
+            </ul>
           </div>
         </div>
       </footer>
