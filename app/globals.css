@@ -142,7 +142,7 @@ h3 { font-size: 22px; }
 .hero-image { z-index: -2; object-fit: cover; animation: settle 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 @keyframes settle { from { transform: scale(1.06); } to { transform: scale(1); } }
 .hero-inner { padding-block: clamp(96px, 14vw, 160px) clamp(48px, 7vw, 88px); }
-.hero h1 { max-width: 18ch; font-size: clamp(42px, 6.4vw, 80px); line-height: 1.04; letter-spacing: -0.02em; }
+.hero h1 { max-width: 22ch; font-size: clamp(42px, 6.4vw, 80px); line-height: 1.04; letter-spacing: -0.02em; }
 .hero-text { max-width: 580px; margin-top: 24px; font-size: clamp(18px, 1.6vw, 21px); color: rgb(255 255 255 / 0.85); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
 

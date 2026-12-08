@@ -17,7 +17,7 @@ export default function HeroSection({ image }: HeroSectionProps) {
         sizes="100vw"
       />
       <div className="hero-inner container">
-        <h1 id="hero-title">We organise the events where Ghana celebrates.</h1>
+        <h1 id="hero-title">We organise the events where Ghana, Africa and the world celebrate.</h1>
         <p className="hero-text">
           Corporate events, conferences, award ceremonies and sports, planned and run by one team
           from the first meeting to the last guest home.

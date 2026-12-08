@@ -3,7 +3,7 @@
 
 export const site = {
   name: "Fair Play Promotions",
-  tagline: "Event organising and sports promotion in Ghana",
+  tagline: "Event organising and sports promotions",
   email: "fairplaypromotions7@gmail.com",
   phoneDisplay: "059 706 7761",
   phoneHref: "tel:+233597067761",
@@ -14,7 +14,7 @@ export const site = {
   hours: "Monday to Saturday, 8:00 am to 5:00 pm",
   registration: "",
   mission:
-    "We exist to publicly celebrate the days, events, people and achievements that matter, and to use those moments to inspire and strengthen social and economic development in Ghana.",
+    "We exist to publicly celebrate the days, events, people and achievements that matter, and to use those moments to inspire and strengthen social and economic development in Ghana and the world at large.",
 };
 
 export const socials = [
@@ -57,6 +57,12 @@ export const services: Service[] = [
     title: "Award ceremonies",
     summary: "Nominations, judging logistics, red-carpet arrivals and a running order that keeps the night moving.",
     includes: ["Nomination and voting process", "Plaques and citations", "Red carpet and media", "Show running order"],
+  },
+  {
+    slug: "memorials",
+    title: "International memorials",
+    summary: "Commemorations of international days, anniversaries and remembrance occasions, organised with the dignity and protocol they call for.",
+    includes: ["Commemorative programmes", "Memorial lectures and wreath-laying", "Dignitary and protocol management", "Media and public awareness"],
   },
   {
     slug: "launches",
