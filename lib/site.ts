@@ -27,7 +27,8 @@ export const socials = [
 export const nav = [
   { label: "Services", href: "/services" },
   { label: "Sports", href: "/sports" },
-  { label: "Past events", href: "/events" },
+  // Hidden until there is a real track record: restore with app/_hidden/events -> app/events
+  // { label: "Past events", href: "/events" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

@@ -148,6 +148,7 @@ h3 { font-size: 22px; }
 
 /* ---------- Home: intro ---------- */
 .intro { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.intro-aside { display: grid; gap: 20px; justify-items: start; padding-top: 20px; border-top: 2px solid var(--navy); color: var(--stone); }
 .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
 .facts div { padding-block: 16px 20px; border-top: 1px solid var(--rule); }
 .facts dt { font-size: 14px; color: var(--stone); }
@@ -163,7 +164,7 @@ h3 { font-size: 22px; }
 .index-list p { color: var(--stone); max-width: 60ch; }
 .index-list a:hover h3 { color: var(--crimson); }
 .index-list-plain a, .index-list-plain li > div { grid-template-columns: 1fr; }
-.index-list-plain li:first-child { border-top: 2px solid var(--navy); }
+.index-list-plain li:first-child, .index-list-ruled li:first-child { border-top: 2px solid var(--navy); }
 
 /* ---------- Event ledger ---------- */
 .ledger { width: 100%; border-collapse: collapse; text-align: left; }
@@ -186,9 +187,9 @@ h3 { font-size: 22px; }
 .photo-empty span { padding: 6px 12px; background: var(--white); }
 
 /* ---------- Feature band (sports) ---------- */
-.feature { display: grid; grid-template-columns: 1fr 1fr; background: var(--navy); color: rgb(255 255 255 / 0.85); }
-.feature-photo { min-height: 520px; }
-.feature-copy { align-self: center; padding: clamp(48px, 7vw, 104px) var(--gutter); max-width: 620px; }
+.feature { background: var(--navy); color: rgb(255 255 255 / 0.85); }
+.feature-copy { padding-block: var(--section-y); }
+.feature-copy p { max-width: 640px; }
 .feature-copy h2 { color: var(--white); margin-bottom: 20px; }
 .feature-copy .button { margin-top: 32px; }
 
@@ -341,8 +342,6 @@ h3 { font-size: 22px; }
   .utility-tagline { display: none; }
 
   .intro, .split, .contact-layout { grid-template-columns: 1fr; }
-  .feature { grid-template-columns: 1fr; }
-  .feature-photo { min-height: 0; aspect-ratio: 16 / 10; }
   .index-list a, .index-list li > div, .service { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
   .gallery li:first-child { grid-row: auto; }

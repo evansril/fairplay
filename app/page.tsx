@@ -1,9 +1,7 @@
 import Link from "next/link";
 import HeroSection from "@/components/HeroSection";
-import EventLedger from "@/components/EventLedger";
 import ContactBand from "@/components/ContactBand";
-import Photo from "@/components/Photo";
-import { pastEvents, services, site, steps } from "@/lib/site";
+import { services, site, steps } from "@/lib/site";
 
 export default function Home() {
   return (
@@ -13,13 +11,13 @@ export default function Home() {
       <section className="section container intro" aria-labelledby="intro-title">
         <h2 id="intro-title" className="sr-only">About Fair Play Promotions</h2>
         <p className="statement">{site.mission}</p>
-        {/* TODO: replace bracketed figures with real numbers */}
-        <dl className="facts">
-          <div><dt>Founded</dt><dd>[Year]</dd></div>
-          <div><dt>Events delivered</dt><dd>[Number]</dd></div>
-          <div><dt>Guests hosted</dt><dd>[Number]</dd></div>
-          <div><dt>Based in</dt><dd>{site.address}</dd></div>
-        </dl>
+        <div className="intro-aside">
+          <p>
+            We are an Accra-based team that plans, manages and delivers events and sports promotions
+            for organisations, communities and families.
+          </p>
+          <Link className="text-link" href="/about">About Fair Play</Link>
+        </div>
       </section>
 
       <section className="section section-tint" aria-labelledby="services-title">
@@ -41,22 +39,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section container" aria-labelledby="record-title">
-        <div className="section-head">
-          <h2 id="record-title">Recent events</h2>
-          <Link className="text-link" href="/events">Full record</Link>
-        </div>
-        <EventLedger events={pastEvents.slice(0, 4)} caption="Recent events organised by Fair Play Promotions" />
-      </section>
-
+      {/* Add a <Photo src="/sports.jpg" ... /> back here once there is a real sports photo */}
       <section className="feature" aria-labelledby="sports-title">
-        <Photo
-          className="feature-photo"
-          alt="Athletes competing at a Fair Play sports event"
-          needed="a sports event you organised"
-          sizes="(max-width: 860px) 100vw, 50vw"
-        />
-        <div className="feature-copy">
+        <div className="container feature-copy">
           <h2 id="sports-title">Sports, promoted properly</h2>
           <p>
             Alongside events, Fair Play is a sports promotion agency. We organise tournaments and sports

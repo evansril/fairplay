@@ -24,7 +24,7 @@ export default function HeroSection({ image }: HeroSectionProps) {
         </p>
         <div className="hero-actions">
           <Link className="button button-primary" href="/contact">Request a proposal</Link>
-          <Link className="button button-on-dark" href="/events">See past events</Link>
+          <Link className="button button-on-dark" href="/services">Our services</Link>
         </div>
       </div>
     </section>
