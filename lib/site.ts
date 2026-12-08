@@ -3,6 +3,7 @@
 
 export const site = {
   name: "Fair Play Promotions",
+  url: "https://www.fairplaypromotionevent.com",
   tagline: "Event organising and sports promotions",
   email: "fairplaypromotions7@gmail.com",
   phoneDisplay: "059 706 7761",

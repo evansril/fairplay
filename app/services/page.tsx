@@ -6,7 +6,8 @@ import { services, steps } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Corporate events, conferences, award ceremonies, product launches, celebrations and entertainment booking in Ghana.",
+  alternates: { canonical: "/services" },
+  description: "Corporate events, conferences, award ceremonies, international memorials, product launches, celebrations and entertainment booking in Ghana.",
 };
 
 export default function ServicesPage() {

@@ -5,7 +5,8 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Who Fair Play Promotions is, what it stands for and the people behind it.",
+  alternates: { canonical: "/about" },
+  description: "Fair Play Promotions is an Accra-based event organising and sports promotion agency. Read our mission and the values we work by.",
 };
 
 const values = [

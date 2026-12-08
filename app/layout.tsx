@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Public_Sans, Source_Serif_4 } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const sans = Public_Sans({
@@ -15,6 +16,7 @@ const serif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: {
     default: "Fair Play Promotions | Event organising and sports promotion in Ghana",
     template: "%s | Fair Play Promotions",

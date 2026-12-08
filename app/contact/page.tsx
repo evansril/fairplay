@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
+  alternates: { canonical: "/contact" },
   description: "Request a proposal from Fair Play Promotions by phone, WhatsApp or email.",
 };
 

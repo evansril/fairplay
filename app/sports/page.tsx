@@ -5,6 +5,7 @@ import { sportsServices } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sports",
+  alternates: { canonical: "/sports" },
   description: "Tournaments, sports awards, corporate sports days and athlete promotion by Fair Play Promotions.",
 };
 

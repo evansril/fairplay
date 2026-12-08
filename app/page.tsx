@@ -1,11 +1,33 @@
 import Link from "next/link";
 import HeroSection from "@/components/HeroSection";
 import ContactBand from "@/components/ContactBand";
-import { services, site, steps } from "@/lib/site";
+import type { Metadata } from "next";
+import { services, site, socials, steps } from "@/lib/site";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
+// Structured data so search engines can identify the business.
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.name,
+  url: site.url,
+  logo: `${site.url}/logo-mark.png`,
+  email: site.email,
+  telephone: "+233597067761",
+  address: { "@type": "PostalAddress", addressLocality: "Accra", addressCountry: "GH" },
+  sameAs: socials.filter((s) => s.label === "Facebook").map((s) => s.href),
+};
 
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }}
+      />
       <HeroSection image="/playfair.png" />
 
       <section className="section container intro" aria-labelledby="intro-title">
